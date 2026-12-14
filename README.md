@@ -1,6 +1,6 @@
 # FEFE
 
-FEFE is how I work: a team of AI agents that make music, video and software with me, organised like a small company. I started it in late October 2026 and I direct it every day. Most of the code is private, and this GitHub account was empty until December 2026. This page shows how the operation runs.
+FEFE is how I work: a team of AI agents that work with me on music, video and software, organised like a small company. I started it in late October 2026 and I direct it every day. Most of the code is private, and this GitHub account was empty until December 2026. This page shows how the operation runs.
 
 ## The map: we rehearse a job before we build it
 
@@ -24,10 +24,14 @@ So many mistakes get found while they are still a line of text. Every gap goes o
 
 We also tested the map itself. On 40 requests with known answers, false alarms started at 34% of everything it flagged and, after several corrections, ended between 11% and 19%. On requests kept aside, it found a bit more than half of the gaps we expected. One run costs about a tenth of a US cent. It does not replace judgement, but it is a cheap first look.
 
+## The music is played, not generated
+
+I have made music for more than twenty years, with a band and then alone with hardware synthesizers. That has not changed. The agents do not replace the instruments, they work on them: they write sequences that play my real synths over MIDI, prepare projects for the MPC I take on stage and check recordings and mixes. I decide what stays. I build my live visuals myself in Resolume, and the agents add tools and scenes to what I already do.
+
 ## What we have made so far
 
 - **Browser games.** More than fifteen playable prototypes, each with its own developer agent. I play them, say what is wrong, and they come back. Some have music generated live in the browser.
-- **Live visuals and music videos.** 3D scenes written in code and timed to the song, for my own concerts.
+- **3D scenes for the stage.** Written in code and timed to my songs, to use next to the visuals I make in Resolume.
 - **Sound Universe.** My sample library as a galaxy: more than 28,000 sounds placed in 3D by what they sound like, not by their file names. You fly through it, touch a star and hear it.
 - **Studio tools.** Checks on voices and mixes, song projects prepared for the hardware I play live, a recording and delivery queue. [vocal-gate](https://github.com/federicoprevitera/vocal-gate) is the one I have published.
 - **Small apps for real people.** Built for friends and family around one problem each, then changed from their comments.
