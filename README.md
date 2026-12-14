@@ -28,6 +28,12 @@ We also tested the map itself. On 40 requests with known answers, false alarms s
 
 I have made music for more than twenty years, with a band and then alone with hardware synthesizers. That has not changed. The agents do not replace the instruments, they work on them: they write sequences that play my real synths over MIDI, prepare projects for the MPC I take on stage and check recordings and mixes. I decide what stays. I build my live visuals myself in Resolume, and the agents add tools and scenes to what I already do.
 
+## Teaching agents to use real studio tools
+
+Most agents write text and code. Mine also had to learn the tools I work with: the Akai MPC, Ableton Live, the Elektron Analog Four, Resolume, Affinity. They did not know how to use them well when we started.
+
+I did not train a model. I taught them the way you teach a new colleague: show the job, let them try, say what is wrong, write it down. Each tool now has its own procedure and a list of traps we already fell into, and a new agent reads both before touching anything. Some jobs go through MIDI, some through project files, and some by looking at the screen and using the mouse.
+
 ## What we have made so far
 
 - **Browser games.** More than fifteen playable prototypes, each with its own developer agent. I play them, say what is wrong, and they come back. Some have music generated live in the browser.
