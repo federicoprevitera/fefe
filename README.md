@@ -4,7 +4,7 @@ FEFE is how I work: a team of AI agents that work with me on music, video and so
 
 ## The map: we rehearse a job before we build it
 
-This is the part I am most proud of. I asked for a map of the whole operation: every agent, app, queue, alarm and person, and everything that passes between them. Today it has 119 nodes and 232 links. It is a drawing I can read, and also data the agents can reason on.
+It is the clearest example of how we work. I asked for a map of the whole operation: every agent, app, queue, alarm and person, and everything that passes between them. Today it has 119 nodes and 232 links. It is a drawing I can read, and also data the agents can reason on.
 
 Before anyone builds something new, the request is run through the map. A small language model traces the route the job would take and reports three things: the steps, the pieces that do not exist yet, and which of the four questions below have no answer.
 
@@ -26,7 +26,7 @@ We also tested the map itself. On 40 requests with known answers, false alarms s
 
 ## The music is played, not generated
 
-I have made music for more than twenty years, with a band and then alone with hardware synthesizers. That has not changed. The agents do not replace the instruments, they work on them: they write sequences that play my real synths over MIDI, prepare projects for the MPC I take on stage and check recordings and mixes. I decide what stays. I build my live visuals myself in Resolume, and the agents add tools and scenes to what I already do.
+I have made music for more than twenty years, with a band and then alone with hardware synthesizers. That has not changed. The agents work on those same instruments while the playing stays mine: they write sequences that play my real synths over MIDI, prepare projects for the MPC I take on stage and check recordings and mixes. I decide what stays. I build my live visuals myself in Resolume, and the agents add tools and scenes to what I already do.
 
 ## Teaching agents to use real studio tools
 
